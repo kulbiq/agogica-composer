@@ -11,7 +11,7 @@
     "@juce-framework/webview": "file:../../JUCE/modules/juce_gui_extra/native/typescript/webview-interop"
   },
   "devDependencies": {
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite": "^8.3.1"
   }
 }
